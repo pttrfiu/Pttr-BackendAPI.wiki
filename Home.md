@@ -3,8 +3,10 @@
 ## Introduction
 The Pttr Backend API unifies all the legacy API systems currently out in the United States into one unified API layer for both internal use by Pttr mobile and web apps as well as for the free use of the developer community to create better solutions for animal shelters.
 
+You can choose to deploy the unified Pttr API layer to your server, or use our currently running service, currently accessible at `http://pttrapp.com/api/v1`.
+
 ## JSON and CORS
-The API outputs data in JSON and our service (currently accessible at http://pttrapp.com/api/v1) currently accepts CORS. If you need responses returned in JSONP format, make sure to pass a `callback` parameter with the name of the function you want your response wrapped with, 
+The API outputs data in JSON and our service currently accepts CORS. If you need responses returned in JSONP format, make sure to pass a `callback` parameter with the name of the function you want your response wrapped with, 
 
 e.g: `http://pttrapp.com/api/v1/shelters?city=Miami,FL&callback=someCallbackFunction`.
 
@@ -28,9 +30,9 @@ Service-wide, all API endpoints accept these parameters:
 ### URL endpoints
 There are 4 URL endpoints
 * `/animals` - Returns a collection of Animal Objects
-* `/animal/<id>` - Returns an Animal Object
+* `/animal/<id>` - Returns an Animal Object, given an identifier
 * `/shelters` - Returns a collection of Shelter Objects
-* `/shelter/<id>` - Returns a Shelter Object
+* `/shelter/<id>` - Returns a Shelter Object, given an identifier
 
 ### Animal Object
 The `/animals` endpoint returns a collection of Animal objects and the `/animal` endpoint returns an Animal object. Animal Objects have the following properties:
