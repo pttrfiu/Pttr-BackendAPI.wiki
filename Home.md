@@ -35,7 +35,7 @@ There are 4 URL endpoints
 ### Animal Object
 The `/animals` endpoint returns a collection of Animal objects and the `/animal` endpoint returns an Animal object. Animal Objects have the following properties:
 * `name` - Name of the Animal
-* `caseId` - Animal's Case ID
+* `id` - caseId for the Animal, delimited by `<someApi>-` which allows one to determine which remote API the animal's information was obtained from.
 * `belongsToShelter` - ID of shelter this Animal belongs to
 * `description` - Description of the Animal
 * `species` - Is the Animal a dog? cat? bird?
