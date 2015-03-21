@@ -1,5 +1,3 @@
-# Pttr Backend API Developer Docs
-
 ## Introduction
 The Pttr Backend API unifies all the legacy API systems currently out in the United States into one unified API layer for both internal use by Pttr mobile and web apps as well as for the free use of the developer community to create better solutions for animal shelters.
 
