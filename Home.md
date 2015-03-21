@@ -14,8 +14,10 @@ Service-wide, all API endpoints accept these parameters:
 * zipcode
 * limit
 * page
+
 `/shelters` endpoint accepts these parameters:
 * name
+
 `/animals` endpoint accepts these parameters:
 * sex
 * species
