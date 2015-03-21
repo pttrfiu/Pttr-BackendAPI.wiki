@@ -8,7 +8,29 @@ The API outputs data in JSON and our service (currently accessible at http://ptt
 
 e.g: `http://pttrapp.com/api/v1/shelters?city=Miami,FL&callback=someCallbackFunction`.
 
-## Animal Object
+## GET Parameters
+Service-wide, all API endpoints accept these parameters:
+* city
+* zipcode
+* limit
+* page
+`/shelters` endpoint accepts these parameters:
+* name
+`/animals` endpoint accepts these parameters:
+* sex
+* species
+
+
+## Response Structure
+
+### URL endpoints
+There are 4 URL endpoints
+* `/animals` - Returns a collection of Animal Objects
+* `/animal/<id>` - Returns an Animal Object
+* `/shelters` - Returns a collection of Shelter Objects
+* `/shelter/<id>` - Returns a Shelter Object
+
+### Animal Object
 The `/animals` endpoint returns a collection of Animal objects and the `/animal` endpoint returns an Animal object. Animal Objects have the following properties:
 * `name` - Name of the Animal
 * `caseId` - Animal's Case ID
@@ -24,7 +46,7 @@ The `/animals` endpoint returns a collection of Animal objects and the `/animal`
   * `thumbnail` - small thumbnail picture of the animal
   * `largePicture` - high resolution picture of the animal
 
-## Shelter Object
+### Shelter Object
 The `/shelters` endpoint returns a collection of Shelter objects and the `/shelter` endpoint returns an Shelter object. Shelter Objects have the following properties:
 * `name` - Name of the Shelter
 * `address` - Address of the Shelter
