@@ -32,6 +32,12 @@ There are 4 URL endpoints
 * `/shelters` - Returns a collection of Shelter Objects
 * `/shelter/<id>` - Returns a Shelter Object, given an identifier
 
+Each response object comes with 4 properties:
+* `status` - `ok` for API calls that went without a hitch, `error` otherwise
+* `message` - message about the API call, frequently contains information about the API call along with the `status` property
+* `results` - Results of the API call
+* `count` - A count of the returned results
+
 ### Animal Object
 The `/animals` endpoint returns a collection of Animal objects and the `/animal` endpoint returns an Animal object. Animal Objects have the following properties:
 * `name` - Name of the Animal
